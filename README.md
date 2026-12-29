@@ -2,6 +2,8 @@
 
 Fly a Crazyflie to a position setpoint that you move with a joystick.
 
+![Flying a Crazyflie with a joystick](doc/joystick-control.gif)
+
 The node reads `/<ns>/odom`, compares it with the setpoint and sends a world
 frame velocity to `/<ns>/cmd_velocity_world` at 50 Hz.
 
